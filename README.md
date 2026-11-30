@@ -12,7 +12,7 @@ Rise turns these into **Steady**, **Watch** or **Check in**, gives the patient o
 
 ## Try it on an iPhone
 
-**Phone demo (no server needed):** open **https://anikaagra.github.io/startup/** in Safari, then Share › **Add to Home Screen**. It opens full screen like an app, with the real camera and on-device pose tracking. Data stays on the phone.
+**Phone demo (no server needed):** open **https://anikaagra.github.io/myovia/** in Safari, then Share › **Add to Home Screen**. It opens full screen like an app, with the real camera and on-device pose tracking. Data stays on the phone.
 
 - Patient: *Set up my first check*, care-team code **DEMO42**, or tap **Example patient** in the demo bar to open Linda's app with two months of history.
 - Care team: *I'm on a care team* › *Use demo sign-in* (`nurse@demo.rise` / `rise-demo-2026`).

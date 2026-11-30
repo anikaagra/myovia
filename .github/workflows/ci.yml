@@ -25,7 +25,7 @@ jobs:
 
   pages:
     # Builds the phone demo (in-browser data, real camera) and publishes it to the gh-pages branch,
-    # served at https://anikaagra.github.io/startup/
+    # served at https://anikaagra.github.io/myovia/
     needs: test
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
