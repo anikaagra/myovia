@@ -1,4 +1,6 @@
-# Rise
+# Myovia
+
+**Pitch deck and demo video:** [`pitch/`](pitch/README.md)
 
 A 3-minute muscle check on the phone for people taking GLP-1 medications.
 
