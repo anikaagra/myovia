@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Myovia Demo</title>
+<meta name="description" content="A 90-second screen recording of Myovia, a phone check of muscle for people on GLP-1 medications.">
+<link rel="icon" href="../icon.svg">
+<style>
+  :root { --bg:#F4F7FB; --ink:#0A2342; --muted:#4A6080; --accent:#2E6FD8; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font:16px/1.5 "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Arial, sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:40px 16px 56px;
+         display:grid; grid-template-columns:minmax(0,1fr) minmax(0,360px); gap:40px; align-items:center; }
+  .eyebrow { font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 6px; }
+  h1 { font-size:36px; line-height:1.15; margin:0 0 14px; }
+  p { margin:0 0 14px; color:var(--muted); }
+  ol { padding-left:20px; margin:0 0 22px; }
+  li { margin:4px 0; font-weight:600; }
+  .links a { display:inline-block; margin:0 14px 10px 0; color:var(--ink); font-weight:700; }
+  video { display:block; width:auto; height:auto; max-width:100%; max-height:calc(100vh - 64px); margin:0 auto; background:var(--bg); }
+  @media (max-width:720px) { main { grid-template-columns:1fr; gap:24px; padding-top:24px; } .player { order:-1; max-width:340px; margin:0 auto; width:100%; } h1 { font-size:28px; } }
+</style>
+</head>
+<body>
+<main>
+  <section>
+    <p class="eyebrow">Demo</p>
+    <h1>Myovia in 90 seconds</h1>
+    <p>A screen recording of the app on an iPhone: a 3-minute phone check of muscle for people taking GLP-1 medications.</p>
+    <ol>
+      <li>Body scan</li>
+      <li>Chair test</li>
+      <li>Grip</li>
+      <li>One result</li>
+      <li>Nurse flagged</li>
+    </ol>
+    <div class="links">
+      <a href="https://github.com/anikaagra/myovia/blob/main/pitch/Myovia_Pitch_Deck.pdf">Pitch deck (PDF)</a>
+      <a href="../">Try the app</a>
+      <a href="https://github.com/anikaagra/myovia">GitHub</a>
+    </div>
+  </section>
+  <div class="player">
+    <video src="myovia-demo.mp4" poster="poster.jpg" controls playsinline preload="metadata" width="788" height="1634"></video>
+  </div>
+</main>
+</body>
+</html>

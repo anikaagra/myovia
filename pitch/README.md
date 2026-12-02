@@ -10,9 +10,11 @@ Pad-13 pitch, Startup Foundations DeCal, UC Berkeley (December 2026).
 
 ## Demo video
 
-[![Slide 6: Myovia in 90 seconds. Tap to watch the demo](demo-slide.png)](https://drive.google.com/file/d/1hvQeyO11QAR96AUmYTRlNXIsdUihF_qa/view)
+[![Myovia demo, sped up 4x](demo-preview.gif)](https://anikaagra.github.io/myovia/pitch/)
 
-**[Watch the 90-second demo](https://drive.google.com/file/d/1hvQeyO11QAR96AUmYTRlNXIsdUihF_qa/view)**: a screen recording of the app on an iPhone. It shows the body scan, the 30-second chair test, grip, the combined result and the nurse's dashboard.
+**[Watch the full 90-second demo](https://anikaagra.github.io/myovia/pitch/)** (plays in the browser, with the app's voice prompts). It's a screen recording of the app on an iPhone, showing the body scan, the 30-second chair test, grip, the combined result and the nurse's dashboard. The preview above is sped up 4x.
+
+The video file is [`web/public/pitch/myovia-demo.mp4`](../web/public/pitch/myovia-demo.mp4) (H.264, 788x1634, phone frame built in). It is published with the phone demo on every push.
 
 Try the app itself on a phone: **https://anikaagra.github.io/myovia/** (see the [main README](../README.md#try-it-on-an-iphone)).
 
